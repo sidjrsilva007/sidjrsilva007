@@ -4,7 +4,7 @@
       <h1>Oi, eu sou o Sidney!</h1>
       <p>Estou estudando desenvolvimento de software e gosto de colocar o que aprendo em prática nos meus projetos.</p>
       <p>Tenho me interessado por aplicativos desktop, interfaces e ferramentas para pequenas comunidades.</p>
-      <p><a href="https://sidneyjuniosilva.framer.website/">Meu portfólio</a> · <a href="https://github.com/sidjrsilva007">Meus projetos</a></p>
+      <p><a href="https://sidneyjuniosilva.framer.website/" target="_blank" rel="noopener noreferrer">Meu portfólio</a> · <a href="https://github.com/sidjrsilva007">Meus projetos</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
       <img src="./assets/ezgif-289e9087452689a8.gif" width="260" alt="Animação de alguém estudando programação no computador" />
@@ -27,3 +27,13 @@
 - **DIA ZERO Servers** — projeto em parceria com um site que reúne informações e orientações para a comunidade.
 
 Nos meus projetos, também venho usando Electron, Node.js, SQLite, Git e Cloudflare.
+
+## Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sidjrsilva007/sidjrsilva007/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sidjrsilva007/sidjrsilva007/output/github-snake.svg">
+  <img alt="Animação de uma cobrinha percorrendo meu gráfico de contribuições no GitHub" src="https://raw.githubusercontent.com/sidjrsilva007/sidjrsilva007/output/github-snake.svg" width="100%">
+</picture>
+
+<p align="center"><sub>Aprendendo e melhorando um projeto de cada vez.</sub></p>
