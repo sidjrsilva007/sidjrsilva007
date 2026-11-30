@@ -2,7 +2,7 @@
   <tr>
     <td width="62%" valign="middle">
       <h1>Oi, eu sou o Sidney!</h1>
-      <p>Estou estudando desenvolvimento de software e gosto de colocar o que aprendo em prática nos meus projetos.</p>
+      <p>Estou cursando Análise e Desenvolvimento de Sistemas na Estácio e gosto de colocar o que aprendo em prática nos meus projetos.</p>
       <p>Tenho me interessado por aplicativos desktop, interfaces e ferramentas para pequenas comunidades.</p>
       <p><a href="https://sidneyjuniosilva.framer.website/" target="_blank" rel="noopener noreferrer">Meu portfólio</a> · <a href="https://github.com/sidjrsilva007">Meus projetos</a></p>
     </td>
